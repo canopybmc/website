@@ -34,4 +34,4 @@ Everything is upstream-aligned: entity-manager for hardware discovery, dbus-sens
 
 ## Come talk to us
 
-Meet us at HPE Discover Barcelona and talk to us about OpenBMC on ProLiant, open firmware in production, long-term support, or getting Canopy running on your platform. Can't make it? [Get in touch](https://9elements.com/contact) any time.
+Meet us at HPE Discover Barcelona and talk to us about OpenBMC on ProLiant, open firmware in production, long-term support, or getting Canopy running on your platform. Can't make it? [Get in touch](https://9esec.io/contact/) any time.
